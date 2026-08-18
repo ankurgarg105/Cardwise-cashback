@@ -1,0 +1,39 @@
+card_id,rule_type,rule_key,category,rate,cap,benefit_type,channel,confidence
+hsbc_live_plus,mcc,5812,Dining,0.1,1200,cashback,online,High
+hsbc_live_plus,mcc,5411,Grocery,0.1,1200,cashback,all,High
+hsbc_live_plus,mcc,5399,Shopping,0.1,1200,cashback,all,Medium
+hsbc_live_plus,mcc,5732,Shopping,0.1,1200,cashback,all,Medium
+hsbc_live_plus,mcc,5941,Shopping,0.1,1200,cashback,all,Medium
+hsbc_live_plus,mcc,5541,Fuel,0.0,0,excluded,all,High
+hsbc_cashback,mcc,5812,Dining,0.1,1000,cashback,all,High
+hsbc_cashback,mcc,5411,Grocery,0.1,1000,cashback,all,High
+hsbc_cashback,mcc,5541,Fuel,0.0,0,excluded,all,High
+hsbc_rupay_cashback,mcc,5812,Dining,0.1,400,cashback,all,High
+hsbc_rupay_cashback,mcc,5411,Grocery,0.1,400,cashback,all,High
+sbi_cashback,channel,online,Online eligible,0.05,2000,cashback,online,High
+sbi_cashback,channel,offline,Offline eligible,0.01,2000,cashback,offline,High
+hdfc_millennia,merchant,amazon,Amazon,0.05,0,cashback,online,High
+hdfc_millennia,merchant,flipkart,Flipkart,0.05,0,cashback,online,High
+hdfc_millennia,merchant,myntra,Myntra,0.05,0,cashback,online,High
+hdfc_millennia,merchant,swiggy,Swiggy,0.05,0,cashback,online,High
+hdfc_millennia,merchant,zomato,Zomato,0.05,0,cashback,online,High
+hdfc_millennia,merchant,bookmyshow,BookMyShow,0.05,0,cashback,online,High
+hdfc_millennia,mcc,0000,Other eligible,0.01,0,cashback,all,Medium
+axis_ace,merchant,swiggy,Swiggy,0.04,500,cashback,online,High
+axis_ace,merchant,zomato,Zomato,0.04,500,cashback,online,High
+axis_ace,merchant,ola,Ola,0.04,500,cashback,online,High
+axis_ace,channel,utility_googlepay,Utilities via Google Pay,0.05,0,cashback,partner_app,High
+axis_ace,mcc,0000,Other eligible,0.015,0,cashback,all,High
+axis_flipkart,merchant,myntra,Myntra,0.075,4000,cashback,online,High
+axis_atlas,mcc,4511,Airlines,0.05,0,miles,all,High
+axis_atlas,mcc,7011,Hotels,0.05,0,miles,all,High
+axis_atlas,mcc,0000,Other eligible,0.02,0,miles,all,High
+hdfc_moneyback_plus,merchant,amazon,Amazon,0.033,0,points,online,High
+hdfc_moneyback_plus,merchant,flipkart,Flipkart,0.033,0,points,online,High
+hdfc_moneyback_plus,merchant,swiggy,Swiggy,0.033,0,points,online,High
+hdfc_moneyback_plus,merchant,bigbasket,BigBasket,0.033,0,points,online,High
+hdfc_tata_neu_infinity,merchant,tata_neu,Tata Neu,0.05,0,neucoins,online,High
+indusind_eazydiner,merchant,eazydiner,EazyDiner,0.25,1000,discount,partner_app,High
+indusind_eazydiner_platinum,merchant,eazydiner,EazyDiner,0.2,500,discount,partner_app,High
+yes_reserv,channel,online,Online shopping,0.06,0,points,online,Medium
+yes_reserv,channel,offline,Offline shopping,0.03,0,points,offline,Medium

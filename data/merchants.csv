@@ -1,0 +1,20 @@
+merchant_id,merchant_name,likely_mcc,default_channel,confidence
+amazon,Amazon,5399,online,Medium
+flipkart,Flipkart,5399,online,Medium
+myntra,Myntra,5691,online,Medium
+swiggy,Swiggy,5812,online,High
+zomato,Zomato,5812,online,High
+bigbasket,BigBasket,5411,online,Medium
+blinkit,Blinkit,5411,online,Medium
+zepto,Zepto,5411,online,Medium
+bookmyshow,BookMyShow,7832,online,Medium
+uber,Uber,4121,online,Medium
+ola,Ola,4121,online,Medium
+decathlon,Decathlon,5941,offline,High
+croma,Croma,5732,offline,Medium
+indianoil,IndianOil,5541,offline,High
+bpcl,BPCL,5541,offline,High
+hpcl,HPCL,5541,offline,High
+tata_neu,Tata Neu,5399,online,Medium
+eazydiner,EazyDiner,5812,partner_app,High
+airtel_thanks,Airtel Thanks,4814,partner_app,Medium

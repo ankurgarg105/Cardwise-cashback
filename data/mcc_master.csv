@@ -1,0 +1,19 @@
+mcc,description,industry
+4111,Local/suburban passenger transportation,Transport
+4121,Taxicabs/limousines,Transport
+4511,Airlines,Travel
+4814,Telecommunication services,Utilities/Telecom
+4900,Utilities,Utilities
+5311,Department stores,Shopping
+5399,General merchandise,Shopping
+5411,Grocery stores/supermarkets,Grocery
+5541,Service stations,Fuel
+5732,Electronics stores,Shopping
+5811,Caterers,Dining
+5812,Restaurants,Dining
+5813,Drinking places,Dining
+5814,Fast food,Dining
+5941,Sporting goods,Shopping
+5691,Clothing stores,Shopping
+7011,Hotels,Travel
+7832,Motion picture theaters,Entertainment

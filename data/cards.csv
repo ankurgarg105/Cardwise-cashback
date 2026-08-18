@@ -1,0 +1,23 @@
+bank,card_id,card_name,network,annual_fee,reward_type,source_url
+HSBC,hsbc_live_plus,HSBC Live+,Visa,999,cashback,https://www.hsbc.co.in/credit-cards/products/live-plus/
+HSBC,hsbc_cashback,HSBC Cashback,Visa,999,cashback,https://www.hsbc.co.in/credit-cards/products/visa-cashback/
+HSBC,hsbc_rupay_cashback,HSBC RuPay Cashback,RuPay,499,cashback,https://www.hsbc.co.in/credit-cards/products/rupay-cashback-credit-card/
+SBI,sbi_cashback,Cashback SBI Card,Visa/Mastercard,999,cashback,https://www.sbicard.com/en/personal/credit-cards/cashback-sbi-card.html
+HDFC,hdfc_millennia,HDFC Millennia,Visa/Mastercard,1000,cashback,https://www.hdfc.bank.in/credit-cards/millennia-credit-card
+HDFC,hdfc_infinia,HDFC Infinia Metal,Visa,12500,points,https://www.hdfc.bank.in/credit-cards
+HDFC,hdfc_diners_black,HDFC Diners Club Black Metal,Diners Club,10000,points,https://www.hdfc.bank.in/credit-cards
+HDFC,hdfc_tata_neu_infinity,Tata Neu Infinity HDFC,Visa/RuPay,1499,neucoins,https://www.hdfc.bank.in/credit-cards
+HDFC,hdfc_moneyback_plus,HDFC MoneyBack+,Visa/Mastercard,500,points,https://www.hdfc.bank.in/ps/credit-cards-in-india/cashback-credit-card-offers
+HDFC,hdfc_indianoil,IndianOil HDFC Bank,Visa,500,fuel_points,https://www.hdfc.bank.in/credit-cards
+AXIS,axis_ace,Axis ACE,Visa,499,cashback,https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card
+AXIS,axis_airtel,Airtel Axis Bank,Mastercard,500,cashback,https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card
+AXIS,axis_flipkart,Flipkart Axis Bank,Visa,500,cashback,https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card
+AXIS,axis_atlas,Axis Atlas,Visa,5000,miles,https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card
+AXIS,axis_magnus,Axis Magnus,Visa,12500,points,https://www.axis.bank.in/cards/credit-card/axis-bank-magnus-credit-card
+AXIS,axis_cashback,Axis Bank Cashback,Visa,1000,cashback,https://www.axis.bank.in/cards/credit-card/cashback-credit-card
+ICICI,icici_coral,ICICI Coral,Visa/RuPay,500,points,https://campaigns.icicibank.com/credit-card/coralCreditCard/index.html
+ICICI,icici_sapphiro,ICICI Sapphiro,Visa/Amex,6500,points,https://campaigns.icicibank.com/credit-card/sapphiro-credit-card.html
+ICICI,icici_rubyx,ICICI Rubyx,Visa/Amex,3000,points,https://campaigns.icicibank.com/credit-card/rubyx-credit-card.html
+INDUSIND,indusind_eazydiner,IndusInd EazyDiner,Visa,1999,discount+points,https://www.indusind.com/content/dam/indusind-corporate/Other/welcomekit/credit-card-benefits/EazyDiner_Signature_Benefit_Guide.pdf
+INDUSIND,indusind_eazydiner_platinum,IndusInd EazyDiner Platinum,Visa,0,discount+points,https://www.indusind.com/content/dam/indusind-corporate/Other/EazyDiner-platinum_CC_benefits.pdf
+YES,yes_reserv,YES BANK RESERV,Mastercard,2499,points,https://www.yesbank.in/content/published/api/v1.1/assets/CONT4EAD59EF49CE4B8EADB3234B1D9AF541/native/yesbank_credit_card_reserv_value_chart_nov23.pdf
